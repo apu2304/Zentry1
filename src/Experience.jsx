@@ -18,7 +18,7 @@ const Experience = (props) => {
     return (
         <>
             <Environment preset="city" />
-            <Perf position="top-left" />
+            {/* <Perf position="top-left" /> */}
             <PresentationControls global
                 rotation={[0.13, 0.1, 0]}
                 polar={[-0.2, 0.5]} azimuth={[-1, 0.75]}
